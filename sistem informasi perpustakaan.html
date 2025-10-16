@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<!-- saved from url=(0063)file:///D:/cahaya%20pwpb/sistem%20informasi%20perpustakaan.html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <title>Sistem Informasi Perpustakaan</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #5a2603;
+    }
+    .search-box {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    input[type="text"] {
+      padding: 10px;
+      width: 300px;
+      border: 1px solid #e89919;
+      border-radius: 5px;
+    }
+    table {
+      width: 80%;
+      margin: auto;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+    }
+    th, td {
+      padding: 12px;
+      border: 1px solid #ddd;
+      text-align: left;
+    }
+    th {
+      background: #f1d91d;
+      color: white;
+    }
+    tr:hover {
+      background: #f1f1f1;
+    }
+  </style>
+</head>
+<body>
+  <h1>Sistem Informasi Perpustakaan cahaya </h1>
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Cari judul atau penulis..." onkeyup="cariBuku()">
+  </div>
+
+  <table id="tabelBuku">
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Judul Buku</th>
+        <th>Penulis</th>
+        <th>Jumlah stok</th> 
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>pendidikan pancasila</td>
+        <td>yuyus kordiman</td>
+        <td>20</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>sptash</td>
+        <td>anik m. indrastuti</td>
+        <td>30</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>informatika</td>
+        <td>andi novianto</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>seni rupa</td>
+        <td>sugiyanto</td>
+        <td>15</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>sejarah</td>
+        <td>ratna hapsari</td>
+        <td>25</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>pendidikan agama islam</td>
+        <td>H.A.sholeh dimyathi</td>
+        <td>35</td>
+      </tr>
+       <tr>
+        <td>7</td>
+        <td>bupena</td>
+        <td>pipit dwi kamariah</td>
+        <td>27</td>
+      </tr>
+      <tr><td>8</td>
+        <td>dasar tekonologi farmasih</td>
+        <td>sarmoko</td>
+        <td>16</td>
+      </tr>
+      <tr><td>9</td>
+        <td>pemasangan dan konfigurasi perangkat jaringan</td>
+        <td>andi novianto</td>
+        <td>29</td>
+      </tr>
+      
+      <tr><td>10</td>
+        <td>ipas</td>
+        <td>berti sagendra</td>
+        <td>37</td>
+      </tr>
+      
+      <tr><td>11</td>
+        <td>pjok</td>
+        <td>m.azhar msstabshiri indriati agung rahayu</td>
+        <td>18</td>
+      </tr>
+      
+      <tr><td>12</td>
+        <td>keamanan jaringan</td>
+        <td>andi novianto</td>
+        <td>36</td>
+      </tr>
+      
+      <tr><td>13</td>
+        <td>perangkat lunak</td>
+        <td>sumanto kasdhani</td>
+        <td>33</td>
+      </tr>
+      
+      <tr><td>14</td>
+        <td>kimia farmasih analisis</td>
+        <td>rahayu W.</td>
+        <td>10</td>
+      </tr>
+      
+      <tr><td>15</td>
+        <td>basis data</td>
+        <td>henry pandia</td>
+        <td>40</td>
+      </tr>
+      
+      <tr><td>16</td>
+        <td>matematika/td&gt;
+        </td><td>arif ediyanto</td>
+        <td>42</td>
+      </tr>
+      
+      <tr><td>17</td>
+        <td>dasar dasar teknik jaringan komputer dan telekomunikasih</td>
+        <td>andi novianto</td>
+        <td>38</td>
+      </tr>
+      
+      <tr><td>18</td>
+        <td>dadministrasi sistem jaringan</td>
+        <td>andi novianto</td>
+        <td>32</td>
+      </tr>
+      
+      <tr><td>19</td>
+        <td>pemprograman web</td>
+        <td>okta P.</td>
+        <td>12</td>
+      </tr>
+      
+      <tr><td>20</td>
+        <td>dasar dasar pengembangan perangkat lunak dan gim</td>
+        <td>hary wibawanto</td>
+        <td>6</td>
+      </tr>
+      
+      <tr><td>21</td>
+        <td>pkk</td>
+        <td>andi novianto</td>
+        <td>34</td>
+      </tr>
+      
+      <tr><td>22</td>
+        <td>farmakognosi</td>
+        <td>hebert adrianto</td>
+        <td>8</td>
+      </tr>
+      
+      <tr><td>23</td>
+        <td>pemasangan dan konvigurasi perangkat jaringan</td>
+        <td>andi novianto</td>
+        <td>6</td>
+      </tr>
+      
+      <tr><td>24</td>
+        <td>dasar dasar layanan kesehatan</td>
+        <td>hebert adrianto</td>
+        <td>7</td>
+      </tr>
+      
+      <tr><td>25</td>
+        <td>dasar dasar teknologi farmasi</td>
+        <td>hary wibawantosarmako</td>
+        <td>10</td>
+      </tr>
+      
+      <tr><td>26</td>
+        <td>dasar dasar tjkt</td>
+        <td>andi novianto</td>
+        <td>6</td>
+      </tr>
+      
+      <tr><td>27</td>
+        <td>ipa</td>
+        <td>mohammad nur</td>
+        <td>20</td>
+      </tr>
+      
+      <tr><td>28</td>
+        <td>perangkat lunak desain</td>
+        <td>sumantoro</td>
+        <td>16</td>
+      </tr>
+      
+      <tr><td>29</td>
+        <td>sejarah indonesia</td>
+        <td>sudrajat wirajaya</td>
+        <td>18</td>
+      </tr>
+      
+      <tr><td>30</td>
+        <td>kimia farmasianalisis</td>
+        <td>rahayu w.</td>
+        <td>10</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <script>
+    function cariBuku() {
+      let input = document.getElementById("searchInput").value.toLowerCase();
+      let tabel = document.getElementById("tabelBuku");
+      let tr = tabel.getElementsByTagName("tr");
+
+      for (let i = 1; i < tr.length; i++) {
+        let tdJudul = tr[i].getElementsByTagName("td")[1];
+        let tdPenulis = tr[i].getElementsByTagName("td")[2];
+        if (tdJudul || tdPenulis) {
+          let textJudul = tdJudul.textContent || tdJudul.innerText;
+          let textPenulis = tdPenulis.textContent || tdPenulis.innerText;
+          if (textJudul.toLowerCase().indexOf(input) > -1 || textPenulis.toLowerCase().indexOf(input) > -1) {
+            tr[i].style.display = "";
+          } else {
+            tr[i].style.display = "none";
+          }
+        }
+      }
+    }
+  </script>
+
+
+</body></html>
